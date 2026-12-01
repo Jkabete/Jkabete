@@ -6,7 +6,7 @@ I design and build software tools and LLM-based systems for non-technical users,
 
 - **[Unia](https://github.com/Jkabete/unia)**: LLM research assistant that verifies every claim against its sources before taking a position. Python, LangGraph, PostgreSQL with pgvector, Docker.
 - **[Georadar Report Generator](https://github.com/haartt/Georadar-Report-Generator)**: desktop application that turns ground-penetrating radar surveys into complete PDF technical reports. Co-developed; licensed commercially.
-- **Apple Developer Academy, 2025–2026**: iOS and watchOS prototypes in Swift and SwiftUI, as product and project manager.
+- **Apple Developer Academy, 2025–2026**: iOS and watchOS projects in Swift and SwiftUI, as product and project manager. Among them *2089*, a narrative game on climate awareness where swiped choices move five environmental indicators towards different endings (team project, private repository).
 
 ### Background
 
