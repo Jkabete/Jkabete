@@ -1,16 +1,15 @@
-## Hi there 👋
+## Francesco Jacopo Abete
 
-<!--
-**Jkabete/Jkabete** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I design and build software tools and LLM-based systems for non-technical users, from requirements to delivery. Based in Naples, Italy.
 
-Here are some ideas to get you started:
+### Selected work
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[Unia](https://github.com/Jkabete/unia)**: LLM research assistant that verifies every claim against its sources before taking a position. Python, LangGraph, PostgreSQL with pgvector, Docker.
+- **[Georadar Report Generator](https://github.com/haartt/Georadar-Report-Generator)**: desktop application that turns ground-penetrating radar surveys into complete PDF technical reports. Co-developed; licensed commercially.
+- **Apple Developer Academy, 2025–2026**: iOS and watchOS prototypes in Swift and SwiftUI, as product and project manager.
+
+### Background
+
+BSc in Business Management (University of Naples Federico II) and Master's in AI and Innovation Management (Bologna Business School).
+
+[LinkedIn](https://www.linkedin.com/in/francesco-jacopo-abete-0310ba292)
